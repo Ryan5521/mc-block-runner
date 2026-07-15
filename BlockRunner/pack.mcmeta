@@ -1,0 +1,11 @@
+{
+  "pack": {
+    "description": [
+      {"text":"Block Runner ","color":"aqua","bold":true},
+      {"text":"v1","color":"gray","bold":false},
+      {"text":"\nby Ryan5521","color":"dark_aqua","bold":false}
+    ],
+    "min_format": [71, 0],
+    "max_format": [90, 0]
+  }
+}
